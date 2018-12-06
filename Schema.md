@@ -28,12 +28,30 @@ column name     | data type | details
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id`              | integer   | not null, primary key
-`actorId`        | integer    | not null, foreign key
-`movieId`        | integer    | not null, foreign key
+`actor_id`        | integer    | not null, foreign key
+`movie_id`        | integer    | not null, foreign key
 
 ---
-## `actors` (joins table)
+## `actors` 
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id`              | integer   | not null, primary key
 `name`        | string    | not null
+
+---
+
+## `list_items` (joins table)
+column name     | data type | details
+----------------|-----------|-----------------------
+`id`              | integer   | not null, primary key
+`list_id`        | integer    | not null, foreign key
+`movie_id`        | integer    | not null, foreign key
+
+---
+## `lists`
+column name     | data type | details
+----------------|-----------|-----------------------
+`id`              | integer   | not null, primary key
+`title`        | integer    | not null, foreign key
+`user_id`        | integer    | not null, foreign key
+
