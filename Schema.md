@@ -55,3 +55,17 @@ column name     | data type | details
 `title`        | integer    | not null, foreign key
 `user_id`        | integer    | not null, foreign key
 
+---
+## `genre_items` (joins table)
+column name     | data type | details
+----------------|-----------|-----------------------
+`id`              | integer   | not null, primary key
+`genre_id`        | integer    | not null, foreign key
+`movie_id`        | integer    | not null, foreign key
+
+---
+## `genres`
+column name     | data type | details
+----------------|-----------|-----------------------
+`id`              | integer   | not null, primary key
+`name`        | string    | not null
