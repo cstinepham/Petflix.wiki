@@ -1,5 +1,5 @@
 Welcome to the Petflix wiki!
 # Petflix Design Documents
 
-+ [MVP list](mvp-list)
++ [MVP](mvp)
 + [Schema](schema)
