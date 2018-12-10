@@ -16,10 +16,3 @@
 ## `genres`
 * `GET /api/genres `
 * `GET /api/genres/:id `
-
-# Frontend Routes
-* `Root`
-* * `App`
-* * * `NavBar`
-* * * `Main Components`
-* * * `Footer`
