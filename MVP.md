@@ -32,4 +32,5 @@
 * Users can create multiple lists to add different videos
 * Users can name/rename their lists upon creation/edit 
 * Users can add or delete movies to all lists
+* Users can delete lists
 
