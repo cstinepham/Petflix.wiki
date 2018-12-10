@@ -2,15 +2,15 @@
 * `Root`
   * `App`
     * `NavBar`
-    * `Main Components` - Listed Below
+    * `Main Components` (listed below)
     * `Footer`
 
 # Main Component Routes
 
-* `/` - Home 
-* `/login` - SessionForm
-* `/signup` - SessionForm
-* `/movies` - MovieIndex
-  * `/movies/:id` - MovieShow
-* `/lists` - ListIndex
-  * `/lists/:id` - ListShow
+* `/` - `Home `
+* `/login` - `SessionForm`
+* `/signup` - `SessionForm`
+* `/movies` - `MovieIndex`
+  * `/movies/:id` - `MovieShow`
+* `/lists` - `ListIndex`
+  * `/lists/:id` - `ListShow`
