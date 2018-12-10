@@ -36,7 +36,7 @@ column name     | data type | details
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id`              | integer   | not null, primary key
-`title`        | integer    | not null, foreign key
+`title`        | string    | not null, foreign key
 `user_id`        | integer    | not null, foreign key
 
 ---
