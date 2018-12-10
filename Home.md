@@ -4,5 +4,5 @@ Welcome to the Petflix wiki!
 + [MVP](mvp)
 + [Schema](schema)
 + [Sample State](sample-state)
-+ [Routes](routes)
++ [Routes](backend-routes)
 
