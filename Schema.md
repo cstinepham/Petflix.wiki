@@ -40,7 +40,7 @@ column name     | data type | details
 `user_id`        | integer    | not null, foreign key
 
 ---
-## `genre_items` (joins table)
+## `movie_genres` (joins table)
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id`              | integer   | not null, primary key
