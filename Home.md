@@ -5,4 +5,5 @@ Welcome to the Petflix wiki!
 + [Schema](schema)
 + [Sample State](sample-state)
 + [Backend Routes](backend-routes)
++ [Frontend Routes](frontend-routes)
 
