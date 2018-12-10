@@ -22,22 +22,6 @@ column name     | data type | details
 `created_at` | datetime    | not null
 `updated_at` | datetime    | not null
 
-
----
-## `castings` (joins table)
-column name     | data type | details
-----------------|-----------|-----------------------
-`id`              | integer   | not null, primary key
-`actor_id`        | integer    | not null, foreign key
-`movie_id`        | integer    | not null, foreign key
-
----
-## `actors` 
-column name     | data type | details
-----------------|-----------|-----------------------
-`id`              | integer   | not null, primary key
-`name`        | string    | not null
-
 ---
 
 ## `list_items` (joins table)
