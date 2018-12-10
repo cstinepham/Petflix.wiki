@@ -5,7 +5,7 @@
 ## Adequate styling
 * Smooth, bug-free navigation
 * Good seed data
-2. Hosting on Heroku 
+## Hosting on Heroku 
 
 
 ## Listing Videos by Genre
@@ -31,4 +31,5 @@
 * Users can select videos to add to a List for later viewing
 * Users can create multiple lists to add different videos
 * Users can name/rename their lists upon creation/edit 
+* Users can add or delete movies to all lists
 
