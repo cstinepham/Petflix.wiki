@@ -9,15 +9,26 @@
 
 
 ## Listing Videos by Genre
-* Users can view multiple lists of videos by genre for easy scanning and accessibility
+* Users can view multiple lists of videos by genre on home page
+* Video listing will show descriptive thumbnail 
+* Video selection and hover will show further details 
 
 ## Play Videos on Selection
-* Users can play videos with standard video playing functionality (Play, Pause, Time Bar)
+* Users can play videos with standard video playing functionality 
+  * Play
+  * Pause
+  * Timebar
+* Video takes up whole page upon play
+* Ability to exit out of video and go back to home screen
+ 
 
 ## Video Search
-* Users can access a search bar to search for movies by title or genre
+* Users can type in search bar to search for movies by:
+  * Title 
+  * Genre
 
 ## Add Videos to 'My List'
 * Users can select videos to add to a List for later viewing
 * Users can create multiple lists to add different videos
+* Users can name/rename their lists upon creation/edit 
 
