@@ -1,11 +1,12 @@
-## User Auth - Sign up, log in, log out, create demo user
-* Users can: Sign Up, Log In, Log Out
+## 1. Hosting on Heroku (1 day)
+## 2. User Auth: Sign up, log in, log out, create demo user (2 days)
+* Users can sign up, log in, and log out
 * Users stay logged in and can access certain features appropriately 
 
 ## Adequate styling
 * Smooth, bug-free navigation
 * Good seed data
-## Hosting on Heroku 
+
 
 
 ## Listing Videos by Genre
