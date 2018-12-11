@@ -27,7 +27,7 @@
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 
-## Video Search (2 days)
+## 5. Video Search (2 days)
 * Users can type in search bar to search for movies by:
   * Title 
   * Genre
@@ -37,7 +37,7 @@
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 
-## CRUD FEATURE: Creating Movie Lists (3 days)
+## 6. CRUD FEATURE: Creating Movie Lists (3 days)
 * Users can select videos to add to a List for later viewing
 * Users can create multiple lists to add different videos
 * Users can name/rename their lists upon creation/edit 
