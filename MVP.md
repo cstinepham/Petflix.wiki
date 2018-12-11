@@ -1,12 +1,12 @@
-## 1. Hosting on Heroku (0.5 days)
-
-## 2. User Auth (2 days)
+## 1. User Auth (2 days)
 * Users can sign up, log in, and log out
 * Users can sign up via guest to use features of site
 * Users stay logged in and can access certain features appropriately 
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
+
+## 2. Hosting on Heroku (0.5 days)
 
 ## 3. Listing Videos by Genre (3 days)
 * Users can view multiple lists of videos by genre on home page
