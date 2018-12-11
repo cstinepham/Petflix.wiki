@@ -47,5 +47,5 @@
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 
-## Production README (0.5 days)
+## 7. Production README (0.5 days)
 
