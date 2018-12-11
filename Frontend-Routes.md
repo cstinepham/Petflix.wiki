@@ -7,10 +7,10 @@
 
 # Main Component Routes
 
-* `/` - `Home `
 * `/login` - `SessionForm`
 * `/signup` - `SessionForm`
-* `/movies` - `MovieIndex`
-  * `/movies/:id` - `MovieShow`
+* `/` - `MovieIndex`
+* `/watch/:movieId` - `MovieShow` (when watching a movie??)
+* `/search` - `SearchIndex` - Can search movie AND genre... Does it need separate components? (`/search/genre`? or just use one for both...)
 * `/lists` - `ListIndex`
   * `/lists/:id` - `ListShow`
