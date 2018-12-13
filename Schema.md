@@ -20,7 +20,6 @@ column name     | data type | details
 `title`        | string    | not null
 `description`        | text    | not null
 `rating` | string    | not null
-`genre` | string    | not null
 `year` | integer    | not null
 `created_at` | datetime    | not null
 `updated_at` | datetime    | not null
