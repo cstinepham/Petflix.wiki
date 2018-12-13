@@ -8,7 +8,10 @@ column name     | data type | details
 `session_token`   | string    | not null, indexed, unique
 `created_at` | datetime    | not null
 `updated_at` | datetime    | not null
+
+
 ---
+
 
 ## `movies`
 column name     | data type | details
@@ -31,13 +34,19 @@ column name     | data type | details
 `list_id`        | integer    | not null, foreign key
 `movie_id`        | integer    | not null, foreign key
 
+
+* `list_id` will reference `lists` table
+* `movie_id` will reference `movies` table
 ---
 ## `lists`
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id`              | integer   | not null, primary key
-`title`        | string    | not null, foreign key
+`title`        | string    | not null
 `user_id`        | integer    | not null, foreign key
+
+
+* `user_id` will reference `users` table
 
 ---
 ## `movie_genres` (joins table)
@@ -46,6 +55,10 @@ column name     | data type | details
 `id`              | integer   | not null, primary key
 `genre_id`        | integer    | not null, foreign key
 `movie_id`        | integer    | not null, foreign key
+
+
+* `genre_id` will reference `genres` table
+* `movie_id` will reference `movies` table
 
 ---
 ## `genres`
