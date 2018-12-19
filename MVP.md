@@ -32,7 +32,6 @@
   * Title 
   * Genre
 * Search would be instant as user types (don't need to press enter to see results)
-* Users can view by genre via NavBar tab (either in a drop down... or all listed out?)
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
