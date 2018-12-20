@@ -21,6 +21,7 @@ column name     | data type | details
 `description`        | text    | not null
 `rating` | string    | not null
 `year` | integer    | not null
+`genre` | string    | not null
 `created_at` | datetime    | not null
 `updated_at` | datetime    | not null
 
